@@ -1,0 +1,93 @@
+body {
+  font-family: "Noto Sans TC", sans-serif;
+  background: #f6f4ef;
+  text-align: center;
+  padding: 30px;
+}
+
+.logo img {
+  width: 160px;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: #ffffff;
+  max-width: 420px;
+  margin: auto;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+input {
+  width: 80%;
+  padding: 10px;
+  font-size: 16px;
+  margin: 12px 0;
+}
+
+button {
+  background: #6b4b2a;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #54391f;
+}
+
+.error {
+  color: red;
+  margin-top: 10px;
+}
+
+.hidden {
+  display: none;
+}
+
+/* ===== 獎狀 ===== */
+
+.certificate {
+  margin-top: 30px;
+}
+
+.cert-bg {
+  position: relative;
+  background: url("certificate-bg.png") no-repeat center;
+  background-size: cover;
+  max-width: 800px;
+  margin: auto;
+  padding: 80px 60px;
+  aspect-ratio: 4 / 3;
+  box-sizing: border-box;
+}
+
+.cert-title {
+  font-size: 48px;
+  margin-bottom: 30px;
+}
+
+.cert-name {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.cert-text {
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.cert-text.small {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.cert-number {
+  margin-top: 30px;
+  font-size: 18px;
+  font-weight: bold;
+}

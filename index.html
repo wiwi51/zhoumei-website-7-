@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <title>電子獎狀｜梅森者</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- 下載圖片用 -->
+  <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+</head>
+<body>
+
+  <!-- LOGO -->
+  <div class="logo">
+    <img src="logo.png" alt="品牌LOGO">
+  </div>
+
+  <!-- 序號輸入 -->
+  <div class="card" id="inputArea">
+    <h2>輸入序號</h2>
+    <p>請輸入瓶身上的序號</p>
+
+    <input type="text" id="codeInput" placeholder="例如：MEI001">
+    <button onclick="checkCode()">確認</button>
+
+    <p class="error" id="errorMsg"></p>
+  </div>
+
+  <!-- 電子獎狀 -->
+  <div class="certificate hidden" id="certificateArea">
+
+    <div class="cert-bg" id="certContent">
+
+      <h1 class="cert-title">獎狀</h1>
+
+      <h2 class="cert-name">
+        恭喜您成為「<span id="roleName">梅森者</span>」
+      </h2>
+
+      <p class="cert-text">
+        一位將心意傳遞給宇宙的人，<br>
+        也是支持在地農業與循環經濟的行動者。
+      </p>
+
+      <p class="cert-text small">
+        感謝您選擇我們的梅子味噌，<br>
+        讓土地的滋味，得以被延續。
+      </p>
+
+      <p class="cert-number">
+        你是第 <span id="serialNo">000</span> 位梅森者
+      </p>
+
+    </div>
+
+    <button onclick="downloadCert()">下載電子獎狀</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
